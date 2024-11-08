@@ -1,5 +1,6 @@
 package com.mks.learn.concept.immutable;
 
+import java.time.LocalDate;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.Map;
@@ -13,7 +14,7 @@ public class ImmutableDemo {
         map.put("ee","Electronic and Electrical");
         map.put("me","Mechanical");
 
-        EmployeeImmutable employeeImmutable = new EmployeeImmutable(100,"mritunjay", map, new Date());
+        EmployeeImmutable employeeImmutable = new EmployeeImmutable(100,"mritunjay", map, new Date(), LocalDate.now());
 
         Date d = employeeImmutable.getDob();
 

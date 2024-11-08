@@ -1,5 +1,6 @@
 package com.mks.learn.concept.immutable;
 
+import java.time.LocalDate;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.Map;
@@ -24,12 +25,14 @@ public final class EmployeeImmutable {
     final private String name;
     final private Map<String, String> subjectMarks;
     final private Date dob;
+    final private LocalDate create;
 
-    public EmployeeImmutable(int empId, String name, Map<String, String> subjectMarks, Date dob) {
+    public EmployeeImmutable(int empId, String name, Map<String, String> subjectMarks, Date dob, LocalDate create) {
         this.empId = empId;
         this.name = name;
         this.subjectMarks = new HashMap<String, String>(subjectMarks);
         this.dob = new Date(dob.getTime());
+        this.create = create;
     }
 
     public int getEmpId() {
@@ -46,5 +49,9 @@ public final class EmployeeImmutable {
 
     public Date getDob() {
         return new Date(dob.getTime());
+    }
+
+    public LocalDate getCreate() {
+        return create;
     }
 }
