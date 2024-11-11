@@ -1,4 +1,4 @@
-package com.mks.learn.concept.search.sorting;
+package com.mks.learn.concept.sorting;
 
 public class BubbleSort {
 

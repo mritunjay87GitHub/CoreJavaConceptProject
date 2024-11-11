@@ -1,5 +1,14 @@
-package com.mks.learn.concept.search.sorting;
+package com.mks.learn.concept.sorting;
 
+/**
+ *
+ *
+ * 		The array is searched sequentially and unsorted items are moved
+ *         and inserted into the sorted sub-list (in the same array). This
+ *         algorithm is not suitable for large data sets as its average and
+ *         worst case complexity are of O(n^2), where n is the number of
+ *         items.
+ */
 public class InsertionSort {
     public static void main(String []args) {
         System.out.println("Insertion Sort...");
