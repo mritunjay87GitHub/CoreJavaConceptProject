@@ -1,5 +1,12 @@
 package com.mks.learn.concept.designpatter.factory;
 
+/**
+ * Factory pattern is one of most used design pattern in Java.
+ * This provides one of the best ways to create an object.
+ * we create object without exposing the creation logic and
+ *  refer to newly created object using a common interface.
+ */
+
 public class FactoryController {
 
     public static void main(String []args) {
