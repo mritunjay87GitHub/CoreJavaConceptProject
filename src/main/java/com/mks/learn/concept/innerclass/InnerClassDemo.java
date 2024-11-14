@@ -1,4 +1,4 @@
-package com.mks.learn.concept.innserclass;
+package com.mks.learn.concept.innerclass;
 
 public class InnerClassDemo {
 
