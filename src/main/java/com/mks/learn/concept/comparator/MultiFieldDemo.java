@@ -18,6 +18,8 @@ public class MultiFieldDemo {
 
         switch (key) {
             case 1:
+
+                //Comparing Organization on orgId field
                 System.out.println(" Case 1:");
                 List<Organization> orgList1 = orgComparator();
                 Collections.sort(orgList1, new Comparator<Organization>() {
@@ -52,7 +54,7 @@ public class MultiFieldDemo {
         }
     }
 
-
+  // Helper method to create organization list
     private static List<Organization> orgComparator() {
         Organization org1 = new Organization(104, "mks");
         Organization org2 = new Organization(102, "aks");
